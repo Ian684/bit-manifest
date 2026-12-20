@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bit-manifest"
+version = "0.1.0"
+description = "Zero-dependency FPGA bitstream, HWH/XSA, CSR, and driver SHA-256 manifest bundler and verifier"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bit-manifest = "bit_manifest.cli:main"

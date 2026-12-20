@@ -1,0 +1,19 @@
+{
+  "name": "dot4_accel_pynq_z2_release",
+  "version": "1.0.0",
+  "target": "xc7z020",
+  "part": "xc7z020clg400-1",
+  "clocks_mhz": {
+    "fclk_clk0": 100.0
+  },
+  "tool_versions": {
+    "vivado": "2024.1"
+  },
+  "artifacts": [
+    {"role": "bitstream", "path": "sample_artifacts/dot4_accel.bit"},
+    {"role": "hwh", "path": "sample_artifacts/dot4_accel.hwh"},
+    {"role": "csr", "path": "sample_artifacts/csr.json"},
+    {"role": "constraints", "path": "sample_artifacts/constraints.xdc"},
+    {"role": "driver", "path": "sample_artifacts/driver.py"}
+  ]
+}
